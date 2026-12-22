@@ -81,7 +81,9 @@ prefers the switcher's answer. Same screen, same workflow.
 ## Setting it up
 
 1. **Capture the multiview** as a UVC device. Any USB capture stick will do; a Blackmagic
-   UltraStudio Recorder or Web Presenter is the tidy option.
+   UltraStudio Recorder or Web Presenter is the tidy option. On macOS the desktop app asks for
+   **Camera** and **Local Network** access the first time it opens: the first is for capture, the
+   second for the switcher's source names.
 2. **Set the colorimetry** (matrix and range) to match that capture path. See above. Do this
    before you look at any number.
 3. **Draw a region round each multiview window.** On the desktop build the names come from the
@@ -140,4 +142,5 @@ purpose, because the driver doesn't report which matrix it used, and you can't u
 | **A tile is badged `overlay in crop`** | The switcher reports an overlay on that window. Move the inset, or scope an aux instead. |
 | **A tile is badged `uncalibrated`** | The geometry is still the seeded assumption. Calibrate it. |
 | **The test pattern does not land in the boxes** | The colorimetry setting is wrong. Fix that before anything else. |
+| **No capture devices, or the switcher never connects, on macOS** | Camera or Local Network access is off. Turn atem-scopes on under System Settings → Privacy & Security. |
 | **DeckLink is missing from the UI** | The addon was not built. That is expected in the published builds. |

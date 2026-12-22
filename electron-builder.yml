@@ -16,6 +16,17 @@ mac:
     - target: dmg
       arch: [arm64, x64]
   category: public.app-category.video
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  # macOS shows these in its permission prompts, and the release signer reads
+  # them to decide which permissions the app may ask for.
+  extendInfo:
+    NSCameraUsageDescription: >-
+      atem-scopes measures the picture from your USB capture device. Nothing is
+      recorded.
+    NSLocalNetworkUsageDescription: >-
+      atem-scopes connects to your ATEM switcher over the network to read its
+      source names.
 win:
   target: [nsis]
 linux:

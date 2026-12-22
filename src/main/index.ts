@@ -4,6 +4,8 @@ import { electronApp, is, optimizer } from '@electron-toolkit/utils'
 import { atemConnection } from './services/atemConnection'
 import * as decklink from './services/decklink'
 import * as store from './services/store'
+import { localNetworkState } from './local-network'
+import { checkPermissionsAtLaunch } from './permissions'
 import type { CalibrationProfile, Capabilities, Workspace } from '../shared/protocol'
 
 let mainWindow: BrowserWindow | null = null
@@ -79,6 +81,19 @@ app.whenReady().then(() => {
   app.on('browser-window-created', (_, window) => optimizer.watchWindowShortcuts(window))
   registerIpc()
   createWindow()
+  mainWindow?.once('show', () =>
+    checkPermissionsAtLaunch([
+      {
+        kind: 'camera',
+        why: 'Without it, atem-scopes cannot open any USB capture device.'
+      },
+      {
+        kind: 'local-network',
+        why: 'Without it, atem-scopes cannot read source names from an ATEM switcher.',
+        probe: localNetworkState
+      }
+    ])
+  )
 
   app.on('activate', () => {
     if (BrowserWindow.getAllWindows().length === 0) createWindow()
