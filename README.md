@@ -123,17 +123,17 @@ bit where the levels are set wrong on purpose and black falls below zero.
 
 ## Download
 
-**[v0.2.5](https://github.com/stoatworks-labs/atem-scopes/releases/tag/v0.2.5)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v0.2.6](https://github.com/stoatworks-labs/atem-scopes/releases/tag/v0.2.6)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Apple Silicon, Intel</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Apple Silicon · .dmg disk image | [`atem-scopes-0.2.5-arm64.dmg`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.5/atem-scopes-0.2.5-arm64.dmg) | 128 MB |
-| Intel · .dmg disk image | [`atem-scopes-0.2.5.dmg`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.5/atem-scopes-0.2.5.dmg) | 135 MB |
-| Apple Silicon · .pkg installer | [`atem-scopes-0.2.5-macos-arm64.pkg`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.5/atem-scopes-0.2.5-macos-arm64.pkg) | 128 MB |
-| Intel · .pkg installer | [`atem-scopes-0.2.5-macos-x64.pkg`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.5/atem-scopes-0.2.5-macos-x64.pkg) | 135 MB |
+| Apple Silicon · .dmg disk image | [`atem-scopes-0.2.6-arm64.dmg`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.6/atem-scopes-0.2.6-arm64.dmg) | 128 MB |
+| Intel · .dmg disk image | [`atem-scopes-0.2.6.dmg`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.6/atem-scopes-0.2.6.dmg) | 135 MB |
+| Apple Silicon · .pkg installer | [`atem-scopes-0.2.6-macos-arm64.pkg`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.6/atem-scopes-0.2.6-macos-arm64.pkg) | 128 MB |
+| Intel · .pkg installer | [`atem-scopes-0.2.6-macos-x64.pkg`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.6/atem-scopes-0.2.6-macos-x64.pkg) | 135 MB |
 
 </details>
 
@@ -142,7 +142,7 @@ bit where the levels are set wrong on purpose and black falls below zero.
 
 | Build | Download | Size |
 | --- | --- | --- |
-| .exe installer | [`atem-scopes.Setup.0.2.5.exe`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.5/atem-scopes.Setup.0.2.5.exe) | 131 MB |
+| .exe installer | [`atem-scopes.Setup.0.2.6.exe`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.6/atem-scopes.Setup.0.2.6.exe) | 131 MB |
 
 </details>
 
@@ -151,7 +151,7 @@ bit where the levels are set wrong on purpose and black falls below zero.
 
 | Build | Download | Size |
 | --- | --- | --- |
-| AppImage | [`atem-scopes-0.2.5.AppImage`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.5/atem-scopes-0.2.5.AppImage) | 134 MB |
+| AppImage | [`atem-scopes-0.2.6.AppImage`](https://github.com/stoatworks-labs/atem-scopes/releases/download/v0.2.6/atem-scopes-0.2.6.AppImage) | 134 MB |
 
 </details>
 
